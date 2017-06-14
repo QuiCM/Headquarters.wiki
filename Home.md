@@ -1,5 +1,3 @@
-# Home
-
 ## Installation
 
 ## Creating Commands
