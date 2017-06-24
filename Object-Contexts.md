@@ -1,1 +1,0 @@
-## Using the IObjectContext in Headquarters
