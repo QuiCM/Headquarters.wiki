@@ -15,8 +15,8 @@ To build, run dotnet restore followed by dotnet build in the base directory.
 
 ## Creating Commands
 
-* [[The IContextObject|Context-Objects]]
-* [[Basic Commands|Basic-Commands]]
-* [[Commands with Subcommands|Subcommands]]
-* [[Asynchronous Commands|Asynchronous-Commands]]
-* [[Bringing it all together|Commands]]
+* [[The IContextObject|Context-Objects]]     - A brief overview of contexts
+* [[Basic Commands|Basic-Commands]]          - Writing basic commands
+* [[Commands with Subcommands|Subcommands]]  - Writing basic subcommands
+* [[Asynchronous Commands|Asynchronous-Commands]]  - Writing commands with `async` and `await`
+* [[Bringing it all together|Commands]]      - An all-in-one guide covering the above topics
