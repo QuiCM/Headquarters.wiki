@@ -15,6 +15,7 @@ To build, run dotnet restore followed by dotnet build in the base directory.
 
 ## Creating Commands
 
+* [[The IObjectContext|Object-Contexts]]
 * [[Basic Commands|Basic-Commands]]
 * [[Commands with Subcommands|Subcommands]]
 * [[Asynchronous Commands|Asynchronous-Commands]]
