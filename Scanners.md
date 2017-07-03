@@ -25,11 +25,16 @@ public object ScannerCallback(IContextObject context, string match, LightweightP
             .Parse(match);           //Then we invoke the parser
 
     //Finally we retrieve the results from the scanner
+
+    //The lightweight parser stores parsed variables in a queue. Because of this you should ALWAYS
+    //retrieve from the parser in the same order you added.
+    //i.e., we added string, then string, then int, so we must retrieve string, then string, then int
     string scan = lwParser.Get<string>(); //"scan"
-    string number = lwParser.Get<string>(); //"number"
+    string word = lwParser.Get<string>(); //"number"
     int num = lwParser.Get<int>(); //12
 
+
     //The scanner will invoke an InputResultDelegate callback with the object it returns
-    return $"Scanned: '{number} {num}'";
+    return $"Scanned: '{word} {num}'";
 }
 ```
