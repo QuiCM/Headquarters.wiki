@@ -19,6 +19,5 @@ To build, run `dotnet restore` followed by `dotnet build` in the base directory.
 * [[Basic Commands|Basic-Commands]]          - Writing basic commands
 * [[Commands with Subcommands|Subcommands]]  - Writing basic subcommands
 * [[Asynchronous Commands|Asynchronous-Commands]]  - Writing commands with `async` and `await`
-* [[Bringing it all together|Commands]]      - An all-in-one guide covering the above topics
 
 * [[Scanners|Scanners]]                      - Using on the fly input handling, without the rigour of a command structure
