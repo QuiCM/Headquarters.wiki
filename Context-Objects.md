@@ -13,6 +13,16 @@ void Store(T key, object value);
 dynamic Retrieve(T key);
 bool TryRetrieve(T key, out dynamic value);
 ```
+
+Because the `IContextObject` inherits an `IConcurrentStorage<object>` object, these methods are available as
+```csharp
+ConcurrentDictionary<object, object> Storage { get; }
+dynamic this[object key] { get; set; }
+void Store(object key, object value);
+dynamic Retrieve(object key);
+bool TryRetrieve(object key, out dynamic value);
+```
+
 All context objects will provide public access to a `ConcurrentDictionary<object, object>` object. You can freely use this to modify the backing store directly.
 
 Context objects should also provide implementations of the `this[object key]` operator. You can freely get or set values using `dynamic value = context["key"];` or `context["key"] = value`.
