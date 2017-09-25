@@ -6,15 +6,16 @@ A command may have zero or more subcommands.
 Creating a subcommand is very similar to creating a regular command, the only difference is that a subcommand requires a `SubcommandExecutorAttribute`.
 
 ### The SubcommandExecutorAttribute
-A `SubcommandExecutorAttribute` has three required arguments: the name of the parent command, a description of the subcommand, and a trigger on which the subcommand should activate:
+A `SubcommandExecutorAttribute` has four required arguments: the name of the parent command, a description of the subcommand, a matcher on which the subcommand should activate, and options for the matcher:
 ```csharp
-[CommandExecutor("An example parent executor", "parent")]
+//                  Description                 Matcher    Matcher options
+[CommandExecutor("An example parent executor", "parent", RegexStringOptions.None)]
 public object ParentExecutor(IObjectContext context)
 {
     return "Parent says 'Hello world!'";
 }
-
-[SubcommandExecutor(nameof(ParentExecutor), "An example child executor", "child")]
+//                     Parent name             Description               Matcher      Matcher options
+[SubcommandExecutor(nameof(ParentExecutor), "An example child executor", "child", RegexStringOptions.None)]
 public object ChildExecutor(IObjectContext context)
 {
     return "Child says 'Hello world!'";
