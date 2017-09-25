@@ -12,7 +12,7 @@ Simply ensure your command executor is decorated with the `async` keyword and re
 [CommandClass]
 public class ExampleAsyncCommand
 {
-    [CommandExecutor("This is an example async command!", "exampleAsync")]
+    [CommandExecutor("This is an example async command!", "exampleAsync", RegexStringOptions.None)]
     public async Task<object> ExecutorAsync(IObjectContext context)
     {
         await DoAsyncRequest();
@@ -20,4 +20,3 @@ public class ExampleAsyncCommand
     }
 }
 ```
-Note that it is not necessary to append `Async` onto your executor's method name as shown here, but it is considered good practice.
