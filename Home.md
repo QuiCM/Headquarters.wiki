@@ -11,9 +11,9 @@ All of which are available on NuGet.
 
 You will also need .NET Core installed.
 
-To build, run dotnet restore followed by dotnet build in the base directory.
+To build, run `dotnet restore` followed by `dotnet build` in the base directory.
 
-## Creating Commands
+## An Overview of Headquarters
 
 * [[The IContextObject|Context-Objects]]     - A brief overview of contexts
 * [[Basic Commands|Basic-Commands]]          - Writing basic commands
