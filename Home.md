@@ -1,3 +1,5 @@
+**Headquarters** is a powerful library for defining and running commands concurrently. Unlike many command frameworks which require you to box and unbox from `Object`, or convert directly from strings, Headquarters takes care of argument parsing for you, directly converting input arguments into their required parameter types and providing the ability to define converters for your own complex types.
+
 ## Building
 
 Headquarters targets the .NET Standard 1.5 framework and is built using Visual Studio 2017. It requires:
